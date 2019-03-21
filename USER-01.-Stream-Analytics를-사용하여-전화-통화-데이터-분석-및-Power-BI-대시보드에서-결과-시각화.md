@@ -3,7 +3,7 @@
 <br>
 1. Azure 이벤트 허브 만들기 <br>
 2. Stream Analytics 만들기 <br> 
-3. Cosmos DB 만들기 <br> - DB & Collection 생성
+3. Cosmos DB 만들기 - DB & Collection 생성 <br> 
 4. Power BI 계정 확인 <br>
 5. 테스트
 
