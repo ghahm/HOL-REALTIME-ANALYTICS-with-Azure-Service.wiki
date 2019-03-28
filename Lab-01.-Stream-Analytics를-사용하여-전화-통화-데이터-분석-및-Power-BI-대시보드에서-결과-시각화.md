@@ -23,6 +23,9 @@
 ***
 
 ### 3. 이벤트 생성기 애플리케이션 시작
+* telcodatagen.exe.config 파일을 Text Editor로 열어서 설정 변경하기
+* EventHubName 키의 값을 연결 문자열의 EntityPath 값으로 설정
+* Microsoft.ServiceBus.ConnectionString 키 값을 <span style="color:red">**EntityPath 값을 뺀**</span> 연결 문자열로 설정
 
 ***
 
