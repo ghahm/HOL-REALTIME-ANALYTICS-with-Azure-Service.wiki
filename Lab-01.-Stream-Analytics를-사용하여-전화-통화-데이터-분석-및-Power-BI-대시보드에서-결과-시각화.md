@@ -10,7 +10,7 @@
 
 ***
 
-### 2. [Azure 이벤트 허브 만들기](https://docs.microsoft.com/ko-kr/azure/stream-analytics/stream-analytics-manage-job#create-an-azure-event-hub)
+### 2. [Azure Event Hub 만들기](https://docs.microsoft.com/ko-kr/azure/stream-analytics/stream-analytics-manage-job#create-an-azure-event-hub)
 * Pricing Tier
 * (옵션) Enable Kafka
 * (옵션) Make this namespace zone redundant
@@ -24,8 +24,8 @@
 
 ### 3. 이벤트 생성기 애플리케이션 시작
 * telcodatagen.exe.config 파일을 Text Editor로 열어서 설정 변경하기
-* EventHubName 키의 값을 연결 문자열의 EntityPath 값으로 설정
-* Microsoft.ServiceBus.ConnectionString 키 값을 <span style="color:red">**EntityPath 값을 뺀**</span> 연결 문자열로 설정
+* 위의 설정 파일 내 EventHubName 키의 값을 Event Hub 생성할 때 만든 이름으로 설정
+* Microsoft.ServiceBus.ConnectionString 키 값을 **EntityPath 값을 뺀** 연결 문자열로 설정
 
 ***
 
