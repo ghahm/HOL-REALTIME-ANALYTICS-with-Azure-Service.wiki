@@ -11,14 +11,15 @@
 ***
 
 ### 2. [Azure Event Hub 만들기](https://docs.microsoft.com/ko-kr/azure/stream-analytics/stream-analytics-manage-job#create-an-azure-event-hub)
-* Pricing Tier
-* (옵션) Enable Kafka
-* (옵션) Make this namespace zone redundant
-* Throughput Units
-* (옵션) Enable Auto-Inflate
-* Partition Count
-* Message Retention
-* Capture
+* <주의> 리전은 일본 동부 (Stream Analytics와의 연계를 위해)
+* 주요 설정 #1 : Pricing Tier > Standard Tier로 (아래 Enable Auto-Inflate 옵션 활성화를 위해)
+* 주요 설정 #2 :(옵션) Enable Kafka
+* 주요 설정 #3 :(옵션) Make this namespace zone redundant
+* 주요 설정 #4 :Throughput Units
+* 주요 설정 #5 :(옵션) Enable Auto-Inflate
+* 주요 설정 #6 :Partition Count
+* 주요 설정 #7 :Message Retention
+* 주요 설정 #8 :Capture
 
 ***
 
