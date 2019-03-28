@@ -11,6 +11,11 @@
 ***
 
 ### 2. [Azure 이벤트 허브 만들기](https://docs.microsoft.com/ko-kr/azure/stream-analytics/stream-analytics-manage-job#create-an-azure-event-hub)
+* Pricing Tier
+* (옵션) Enable Kafka
+* (옵션) Make this namespace zone redundant
+* Throughput Units
+* (옵션) Enable Auto-Inflate
 
 ***
 
