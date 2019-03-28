@@ -3,7 +3,7 @@
 ![실시간 분석 HOL 아키텍처](https://github.com/ghahm/HOL-REALTIME-ANALYTICS-with-Azure-Service/blob/master/Real-Time%20Analytics.jpg) <br>
 
 ### 1. 리소스 그룹 만들기
-* 이름 - [개인 Prefix]-HOL-01
+* 이름 - [개인 Prefix]-ADS-HOL-01
 
 ### 2. [Azure 이벤트 허브 만들기](https://docs.microsoft.com/ko-kr/azure/stream-analytics/stream-analytics-manage-job#create-an-azure-event-hub)
 
