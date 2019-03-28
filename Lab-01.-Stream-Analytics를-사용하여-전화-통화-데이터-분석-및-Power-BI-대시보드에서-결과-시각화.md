@@ -16,6 +16,9 @@
 * (옵션) Make this namespace zone redundant
 * Throughput Units
 * (옵션) Enable Auto-Inflate
+* Partition Count
+* Message Retention
+* Capture
 
 ***
 
