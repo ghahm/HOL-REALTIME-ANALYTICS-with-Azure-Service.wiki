@@ -53,7 +53,7 @@
 ### 7. Stream Analytics 작업 출력 구성 및 시작 - Cosmos DB
 
 * Cosmos DB 생성하기 - [개인 Prefix]cosmosdb
-* Cosmos DB 포탈 메뉴 중 Data Explorer에서 Collection 생성하기 (Database ID : TestDB / Collection ID : fraudulentcalls / Partition Key : /windowend <주의> Stream Analytics Output의 출력 컬럼이 WindowEnd가 windowend으로 자동 변환되는 듯. WindowEnd으로 할 경우 Stream Analytics Job 에러 발생)
+* Cosmos DB 포탈 메뉴 중 Data Explorer에서 Collection 생성하기 (Database ID : TestDB / Collection ID : fraudulentcalls / Partition Key : windowend <주의> Stream Analytics Output의 출력 컬럼이 WindowEnd가 windowend으로 자동 변환되는 듯. WindowEnd으로 할 경우 Stream Analytics Job 에러 발생)
 
 ***
 
