@@ -53,7 +53,7 @@
 ### 7. Stream Analytics 작업 출력 구성 및 시작 - Cosmos DB
 
 * Cosmos DB 생성하기 - [개인 Prefix]cosmosdb
-* Cosmos DB 포탈 메뉴 중 Data Explorer에서 Collection 생성하기 (Database ID : TestDB / Collection ID : fraudulentcalls / Partition Key : /SwitchNum)
+* Cosmos DB 포탈 메뉴 중 Data Explorer에서 Collection 생성하기 (Database ID : TestDB / Collection ID : fraudulentcalls / Partition Key : /WindowEnd)
 
 ***
 
