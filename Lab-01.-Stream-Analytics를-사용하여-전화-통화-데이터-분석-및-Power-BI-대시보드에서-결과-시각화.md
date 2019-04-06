@@ -40,11 +40,14 @@
 ***
 
 ### 5. Stream Analytics 작업 구성 및 쿼리 정의 하기
-Stream Analytics 교육 자료를 참고하여 쿼리 내용 확인
+* Stream Analytics 교육 자료를 참고하여 쿼리 내용 확인
+* Stream Analytics Job 시작하기
 ***
 
 ### 6. Stream Analytics 작업을 시작하고 출력을 Power BI로 시각화 하기
 * Stream Analytics 작업 쿼리가 정상 처리되면 앞에서 만든 ASAdataset 데이터 세트가 데이터 세트 탭에서 확인 가능
+* Power BI에서 대시보드의 카드 타일 만들기
+* Power BI에서 대시보드의 꺾은선형 차트 타일 만들기
 ***
 
 ### 7. Stream Analytics 작업 출력 구성 및 시작 - Cosmos DB
