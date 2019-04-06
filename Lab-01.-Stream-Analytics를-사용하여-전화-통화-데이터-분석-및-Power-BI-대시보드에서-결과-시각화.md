@@ -71,3 +71,4 @@
 * (1) 작업 입력 구성 : Event Hub
 * (2) 작업 출력 구성 : Cosmos DB (Collection name pattern : fraudulentcalls), Azure Database for MySQL, Azure SQL Database
 * (3) 쿼리 정의 및 Job 실행
+* (4) Power BI Desktop으로 시각화 하기
