@@ -24,6 +24,7 @@
 ***
 
 ### 3. 이벤트 생성기 애플리케이션 시작
+* code 탭에 있는 TelcoGenerator.zip 파일 다운로드
 * telcodatagen.exe.config 파일을 Text Editor로 열어서 설정 변경하기
 * 위의 설정 파일 내 EventHubName 키의 값을 Event Hub 생성할 때 만든 이름으로 설정
 * Microsoft.ServiceBus.ConnectionString 키 값을 아래 연결 문자열로 설정 (Event Hub 포탈 화면 내에서 아래 순서로 화면 이동) <br>
