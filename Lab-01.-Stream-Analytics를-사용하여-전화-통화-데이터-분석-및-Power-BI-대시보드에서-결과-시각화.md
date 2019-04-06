@@ -27,7 +27,7 @@
 * code 탭에 있는 TelcoGenerator.zip 파일 다운로드
 * **telcodatagen.exe.config** 파일을 Text Editor로 열어서 설정 변경하기
 * 위의 설정 파일 내 EventHubName 키의 값을 Event Hub 생성할 때 만든 이름으로 설정
-* Microsoft.ServiceBus.ConnectionString 키 값을 아래 연결 문자열로 설정 (Event Hub 포탈 화면 내에서 아래 순서로 화면 이동) <br>
+* Microsoft.ServiceBus.ConnectionString 키 값을 아래 연결 문자열로 설정 (**Event Hubs Namespace 포탈** 화면 내에서 아래 순서로 화면 이동) <br>
  : Shared access policies 설정 > RootManageSharedAccessKey > **Connection string–primary key (연결 문자열 키값)** 
 * 정상적으로 설정하여 실행된 경우, 약 2~3분 후부터 Event Hub 모니터링 차트에서 메시지 수가 증가되는 것을 확인 가능 <br>
  : 메시지 수가 증가되지 않는 경우 대부분 위의 설정값 에러일 가능성이 높음
