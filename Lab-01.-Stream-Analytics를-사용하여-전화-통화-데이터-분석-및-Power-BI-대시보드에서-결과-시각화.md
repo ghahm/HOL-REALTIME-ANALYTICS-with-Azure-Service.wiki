@@ -40,12 +40,11 @@
 ***
 
 ### 5. Stream Analytics 작업 구성 및 쿼리 정의 하기
-1. 입력 데이터를 분석하는 쿼리 정의
-* 쿼리 : 사기성 호출을 검사하려면 CallRecTime 값에 따라 스트리밍 데이터를 자체 조인하면 됩니다. 그 후 CallingIMSI 값(발신 번호)이 동일하지만 SwitchNum 값(발신 국가)은 다른 호출 레코드를 찾을 수 있습니다. 
+Stream Analytics 교육 자료를 참고하여 쿼리 내용 확인
 ***
 
 ### 6. Stream Analytics 작업을 시작하고 출력을 Power BI로 시각화 하기
-
+* Stream Analytics 작업 쿼리가 정상 처리되면 앞에서 만든 ASAdataset 데이터 세트가 데이터 세트 탭에서 확인 가능
 ***
 
 ### 7. Stream Analytics 작업 출력 구성 및 시작 - Cosmos DB
