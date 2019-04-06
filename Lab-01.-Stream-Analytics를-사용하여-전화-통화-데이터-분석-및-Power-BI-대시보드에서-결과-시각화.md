@@ -52,17 +52,18 @@
 
 ### 7. Stream Analytics 작업 출력 구성 및 시작 - Cosmos DB
 
-* Cosmos DB 생성하기
+* Cosmos DB 생성하기 - [개인 Prefix]cosmosdb
+* Cosmos DB 포탈 메뉴 중 Data Explorer에서 Collection 생성하기 (Database ID : TestDB / Collection ID : fraudulentcalls / Partition Key : /SwitchNum)
 
 ***
 
 ### 8. Stream Analytics 작업 출력 구성 및 시작 - Azure Database for MySQL
-* Azure Database for MySQL 생성하기
+* Azure Database for MySQL 생성하기 - [개인 Prefix]mysqldb
 
 ***
 
 ### 9. Stream Analytics 작업 출력 구성 및 시작 - Azure SQL Database
-* Azure Database for MySQL 생성하기
+* Azure Database for MySQL 생성하기 - [개인 Prefix]mssqldb
 
 ***
 
