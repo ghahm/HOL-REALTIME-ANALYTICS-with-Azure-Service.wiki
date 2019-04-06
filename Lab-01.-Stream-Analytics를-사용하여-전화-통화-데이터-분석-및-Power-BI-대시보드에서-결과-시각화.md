@@ -52,17 +52,17 @@
 
 ### 7. Stream Analytics 작업 출력 구성 및 시작 - Cosmos DB
 
-* C
+* Cosmos DB 생성하기
 
 ***
 
 ### 8. Stream Analytics 작업 출력 구성 및 시작 - Azure Database for MySQL
-* C
+* Azure Database for MySQL 생성하기
 
 ***
 
 ### 9. Stream Analytics 작업 출력 구성 및 시작 - Azure SQL Database
-* C
+* Azure Database for MySQL 생성하기
 
 ***
 
