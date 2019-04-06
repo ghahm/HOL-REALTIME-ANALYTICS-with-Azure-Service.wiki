@@ -59,11 +59,22 @@
 
 ### 8. Stream Analytics 작업 출력 구성 및 시작 - Azure Database for MySQL
 * Azure Database for MySQL 생성하기 - [개인 Prefix]mysqldb
-
+* Connection security에서 Firewall 설정을 위해 Add client IP 수행
+* SSL settings를 Disabled로 수정
+* MySQL Workbench - <주의> Connection 설정 시 Username은 [username]@[dbname]
+* 테이블 생성 쿼리 : CREATE TABLE dbo.fraudulentcalls (
+    windowend DATETIME PRIMARY KEY,
+    fraudulentcalls int
+);
 ***
 
 ### 9. Stream Analytics 작업 출력 구성 및 시작 - Azure SQL Database
 * Azure Database for MySQL 생성하기 - [개인 Prefix]mssqldb
+* SQL server에서 Firewall 설정을 위해 Add client IP 수행
+* 테이블 생성 쿼리 : CREATE TABLE dbo.fraudulentcalls (
+    windowend DATETIME2 PRIMARY KEY,
+    fraudulentcalls int
+);
 
 ***
 
