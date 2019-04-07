@@ -3,10 +3,14 @@
 ## (1) Event Hub에서 Azure Data Explorer(ADE)로 데이터 수집
 
 ### 1. [Azure 데이터 탐색기에서 대상 테이블 만들기](https://docs.microsoft.com/ko-kr/azure/data-explorer/ingest-data-event-hub#create-a-target-table-in-azure-data-explorer)
-* Lab 01에서 생성한 Event Hub를 사용
-* 테이블 생성 쿼리 : .create table fraudulentcalls (windowend: datetime, fraudulentcalls : int)
+* Lab 01에서 생성한 Event Hub를 사용 <br><br>
+* 테이블 생성 쿼리 : .create table TelcoTable (CallrecTime: datetime, SwitchNum: string, CallingNum: string, CallingIMSI:string, CalledNum:string, CalledIMSI:string) <br><br>
+* 데이터 수집을 위한 json mapping 정보 생성 쿼리 : .create table TelcoTable ingestion json mapping 'TelcoMapping' '[{"column":"CallrecTime","path":"$.CallrecTime","datatype":"datetime"},{"column":"SwitchNum","path":"$.SwitchNum","datatype":"string"},{"column":"CallingNum","path":"$.CallingNum","datatype":"string"},{"column":"CallingIMSI","path":"$.CallingIMSI","datatype":"string"},{"column":"CalledNum","path":"$.CalledNum","datatype":"string"},{"column":"CalledIMSI","path":"$.CalledIMSI","datatype":"string"}]' <br><br>
 * Event Hub에 연결하기 : 해당 DB 메뉴 중 Data ingestion
 ***
+
+### 2. 데이터 생성 시뮬레이터를 실행하고 ADE의 DB의 데이터 수집 여부 확인
+**<주의>** ADE에는 데이터 수집을 위한 집계(일괄 처리) 정책이 있으며, 이는 수집 프로세스를 최적화하도록 설계되었습니다. 정책이 5분으로 구성되어 있으므로 대기 시간이 발생할 수 있습니다.
 <br>
 <br>
 <br>
