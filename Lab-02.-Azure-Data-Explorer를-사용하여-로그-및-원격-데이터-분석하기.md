@@ -55,7 +55,6 @@ TelcoTable <br>
 on $left.CalledIMSI == $right.T2CalledIMSI  <br>
 | where datetime_diff('second', CallRecTime, T2CallRecTime) between (1 .. 5)  <br>
 and SwitchNum != T2SwitchNum  <br>
-and CallRecTime > datetime(2019-04-07)  <br>
 | summarize count() by CallRecTime=bin(CallRecTime, 1m)  <br>
 ***
 
