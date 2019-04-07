@@ -1,0 +1,23 @@
+# < HOL 시나리오 >
+![](https://github.com/ghahm/HOL-REALTIME-ANALYTICS-with-Azure-Service/blob/master/Real-Time%20Analytics2.jpg)
+## (1) Event Hub에서 Azure Data Explorer(ADE)로 데이터 수집
+
+### 1. [Azure 데이터 탐색기에서 대상 테이블 만들기](https://docs.microsoft.com/ko-kr/azure/data-explorer/ingest-data-event-hub#create-a-target-table-in-azure-data-explorer)
+***
+<br>
+<br>
+<br>
+
+## (2) Azure Data Explorer에서 데이터 쿼리하기 및 Power BI를 사용하여 데이터 시각화하기
+
+### 1. [Azure Data Explore 클러스터 생성하기](https://docs.microsoft.com/ko-kr/azure/data-explorer/create-cluster-database-portal)
+***
+
+### 2. [Azure Data Explor에서 대상 테이블 만들기](https://docs.microsoft.com/ko-kr/azure/data-explorer/ingest-data-event-hub#create-a-target-table-in-azure-data-explorer)
+***
+
+### 3. [Azure Data Explore 애플리케이션에 로그인하기하고 생성한 클러스터 생성하기](https://docs.microsoft.com/ko-kr/azure/data-explorer/web-query-data#sign-in-to-the-application)
+***
+
+### 4. [쿼리 실행해 보기](https://docs.microsoft.com/ko-kr/azure/data-explorer/web-query-data#run-queries)
+***
