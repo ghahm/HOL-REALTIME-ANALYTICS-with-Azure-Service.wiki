@@ -21,3 +21,12 @@
 
 ### 4. [쿼리 실행해 보기](https://docs.microsoft.com/ko-kr/azure/data-explorer/web-query-data#run-queries)
 ***
+
+### 5. [Power BI용 Azure Data Explorer 커넥터를 사용하여 데이터 시각화](https://docs.microsoft.com/ko-kr/azure/data-explorer/power-bi-connector)
+***
+
+### 6. [Power BI에서 가져온 쿼리를 사용하여 데이터 시각화](https://docs.microsoft.com/ko-kr/azure/data-explorer/power-bi-imported-query)
+***
+
+### 7. [Azure 데이터 탐색기에서 시계열 분석](https://docs.microsoft.com/ko-kr/azure/data-explorer/time-series-analysis)
+***
