@@ -3,6 +3,8 @@
 ## (1) Event Hub에서 Azure Data Explorer(ADE)로 데이터 수집
 
 ### 1. [Azure 데이터 탐색기에서 대상 테이블 만들기](https://docs.microsoft.com/ko-kr/azure/data-explorer/ingest-data-event-hub#create-a-target-table-in-azure-data-explorer)
+* Lab 01에서 생성한 Event Hub를 사용
+* 테이블 생성 쿼리 : .create table fraudulentcalls (windowend: datetime, fraudulentcalls : int)
 ***
 <br>
 <br>
