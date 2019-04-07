@@ -31,6 +31,7 @@
  : Shared access policies 설정 > RootManageSharedAccessKey > **Connection string–primary key (연결 문자열 키값)** 
 * 정상적으로 설정하여 실행된 경우, 약 2~3분 후부터 Event Hub 모니터링 차트에서 메시지 수가 증가되는 것을 확인 가능 <br>
  : 메시지 수가 증가되지 않는 경우 대부분 위의 설정값 에러일 가능성이 높음
+* [json sample](https://github.com/Azure/azure-stream-analytics/blob/master/Sample%20Data/telco.json)
 
 ***
 
