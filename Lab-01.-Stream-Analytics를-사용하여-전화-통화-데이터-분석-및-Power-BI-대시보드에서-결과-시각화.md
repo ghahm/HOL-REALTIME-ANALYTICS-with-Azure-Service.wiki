@@ -73,7 +73,7 @@
 * (1) 작업 입력 구성 : Event Hub
 * (2) 작업 출력 구성 : Cosmos DB (Collection name pattern : fraudulentcalls), Azure SQL Database
 * (3) 쿼리 정의 및 Job 실행
-WITH query01 AS (
+WITH [alias name] AS (
     SELECT System.Timestamp AS WindowEnd, COUNT(*) AS FraudulentCalls
     FROM "CallStream" CS1 TIMESTAMP BY CallRecTime
     JOIN "CallStream" CS2 TIMESTAMP BY CallRecTime
@@ -82,6 +82,6 @@ WITH query01 AS (
     WHERE CS1.SwitchNum != CS2.SwitchNum
     GROUP BY TumblingWindow(Duration(second, 1))
 )
-SELECT * INTO MySQLDBoutput FROM query01
-SELECT * INTO MyCosmosDBoutput FROM query01
+SELECT * INTO [Output Name 01] FROM [alias name]
+SELECT * INTO [Output Name 02] FROM [alias name]
 * (4) Power BI Desktop으로 시각화 하기
