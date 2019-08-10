@@ -2,7 +2,7 @@
 ## Stream Analytics를 사용하여 전화 통화 데이터 분석 및 Power BI 대시보드에서 결과 시각화 <br><br><br>
 ![실시간 분석 HOL 아키텍처](https://github.com/ghahm/HOL-REALTIME-ANALYTICS-with-Azure-Service/blob/master/Real-Time%20Analytics.jpg) <br>
 
-
+[[원본 자료]](https://docs.microsoft.com/ko-kr/azure/stream-analytics/stream-analytics-manage-job#define-a-query-to-analyze-input-data) 를 참고하여 일부 수정 / 추가함
 ***
 
 ### 1. 리소스 그룹 만들기
@@ -29,7 +29,7 @@
 * 위의 설정 파일 내 EventHubName 키의 값을 Event Hub 생성할 때 만든 이름으로 설정
 * Microsoft.ServiceBus.ConnectionString 키 값을 아래 연결 문자열로 설정 (**Event Hubs Namespace 포탈** 화면 내에서 아래 순서로 화면 이동) <br>
  : Shared access policies 설정 > RootManageSharedAccessKey > **Connection string–primary key (연결 문자열 키값)** 
-* 실행 명령어 : telcodatagen.exe 1000 0.2 2
+* 실행 명령어 : telcodatagen.exe 1000 0.2 2 (매개 변수 : [1] 시간당 호출 데이터 레코드 수 / [2] 사기 확률 / [3] 실행 기간(시간))
 * 정상적으로 설정하여 실행된 경우, 약 2~3분 후부터 Event Hub 모니터링 차트에서 메시지 수가 증가되는 것을 확인 가능 <br>
  : 메시지 수가 증가되지 않는 경우 대부분 위의 설정값 에러일 가능성이 높음
 * [json sample](https://github.com/Azure/azure-stream-analytics/blob/master/Sample%20Data/telco.json)
