@@ -57,6 +57,11 @@ on $left.CalledIMSI == $right.T2CalledIMSI  <br>
 | where datetime_diff('second', CallRecTime, T2CallRecTime) between (1 .. 5)  <br>
 and SwitchNum != T2SwitchNum  <br>
 | summarize count() by CallRecTime=bin(CallRecTime, 1m)  <br>
+
+* **기본 쿼리** : 그래픽 출력 <br>
+[예시] <br>
+위의 '조건 조회 #3'에 아래 render 코드 추가하고 실행 <br>
+| render timechart
 ***
 
 <br>
