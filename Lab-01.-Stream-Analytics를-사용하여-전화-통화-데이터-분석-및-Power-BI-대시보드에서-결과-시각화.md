@@ -73,15 +73,15 @@
 * (1) 작업 입력 구성 : Event Hub
 * (2) 작업 출력 구성 : Cosmos DB (Collection name pattern : fraudulentcalls), Azure SQL Database
 * (3) 쿼리 정의 및 Job 실행
-WITH [alias name] AS (
-    SELECT System.Timestamp AS WindowEnd, COUNT(*) AS FraudulentCalls
-    FROM "CallStream" CS1 TIMESTAMP BY CallRecTime
-    JOIN "CallStream" CS2 TIMESTAMP BY CallRecTime
-    ON CS1.CallingIMSI = CS2.CallingIMSI
-    AND DATEDIFF(ss, CS1, CS2) BETWEEN 1 AND 5
-    WHERE CS1.SwitchNum != CS2.SwitchNum
-    GROUP BY TumblingWindow(Duration(second, 1))
-)
-SELECT * INTO [Output Name 01] FROM [alias name]
-SELECT * INTO [Output Name 02] FROM [alias name]
+<br> WITH [alias name] AS (
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SELECT System.Timestamp AS WindowEnd, COUNT(*) AS FraudulentCalls
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    FROM "CallStream" CS1 TIMESTAMP BY CallRecTime
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    JOIN "CallStream" CS2 TIMESTAMP BY CallRecTime
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    ON CS1.CallingIMSI = CS2.CallingIMSI
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    AND DATEDIFF(ss, CS1, CS2) BETWEEN 1 AND 5
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    WHERE CS1.SwitchNum != CS2.SwitchNum
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    GROUP BY TumblingWindow(Duration(second, 1))
+<br>)
+<br> SELECT * INTO [Output Name 01] FROM [alias name]
+<br> SELECT * INTO [Output Name 02] FROM [alias name]
 * (4) Power BI Desktop으로 시각화 하기
