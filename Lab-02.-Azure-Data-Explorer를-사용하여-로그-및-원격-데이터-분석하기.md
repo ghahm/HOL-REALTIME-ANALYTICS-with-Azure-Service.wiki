@@ -14,7 +14,7 @@
 <br>
 
 ### 2. 데이터 생성 시뮬레이터를 실행하고 ADE의 DB의 데이터 수집 여부 확인
-**<주의>** ADE에는 데이터 수집을 위한 집계 정책(IngestionBatching policy) 이 있으며, 이는 수집 프로세스를 최적화하도록 설계되었습니다. (Small Data Chunk는 Batch로 Ingestion하는 것이 성능이 높음) 기본 정책이 5분으로 구성되어 있으므로 대기 시간이 발생할 수 있습니다.
+**<주의>** ADE에는 데이터 수집을 위한 집계 정책(IngestionBatching policy) 이 있으며, 이는 수집 프로세스를 최적화하도록 설계되었습니다. (Small Data Chunk는 Batch로 Ingestion하는 것이 성능이 높음) 기본 정책이 5분 주기로 구성되어 있으므로 대기 시간이 발생할 수 있습니다.
 <br>
 <br>
 
