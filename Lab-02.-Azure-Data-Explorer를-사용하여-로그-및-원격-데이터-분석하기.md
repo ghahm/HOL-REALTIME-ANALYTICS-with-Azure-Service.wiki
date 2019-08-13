@@ -6,9 +6,9 @@
 * Lab 01에서 생성한 Event Hub를 사용 <br><br>
 * 위 링크의 테이블 생성 가이드를 참고하되 실제 테이블 생성과 json mapping 쿼리는 아래를 쿼리를 사용할 것  <br><br>
 * **(ㄱ) Azure Portal에서 데이터베이스 생성하기** : TelcoDemoDB <br>
-* **(ㄴ) 테이블 생성 명령어 실행**  <br>
+* **(ㄴ) ADX 쿼리 창에서 테이블 생성 명령어 실행**  <br>
 .create table TelcoTable (CallRecTime: datetime, SwitchNum: string, CallingNum: string, CallingIMSI:string, CalledNum:string, CalledIMSI:string) <br><br>
-* **(ㄷ) 데이터 수집을 위한 json mapping 정보 생성 명령어 실행**  <br>
+* **(ㄷ) ADX 쿼리 창에서 데이터 수집을 위한 json mapping 정보 생성 명령어 실행**  <br>
 .create table TelcoTable ingestion json mapping 'TelcoMapping' '[{"column":"CallRecTime","path":"$.callrecTime","datatype":"datetime"},{"column":"SwitchNum","path":"$.SwitchNum","datatype":"string"},{"column":"CallingNum","path":"$.CallingNum","datatype":"string"},{"column":"CallingIMSI","path":"$.CallingIMSI","datatype":"string"},{"column":"CalledNum","path":"$.CalledNum","datatype":"string"},{"column":"CalledIMSI","path":"$.CalledIMSI","datatype":"string"}]'  <br><br>
 * **(ㄹ) [Event Hub 연결하기](https://docs.microsoft.com/ko-kr/azure/data-explorer/ingest-data-event-hub#connect-to-the-event-hub)** : 해당 DB 메뉴 중 Data ingestion (위 링크의 설정 예시를 참고하여 기본 Event Hub 연결하기)
 <br>
